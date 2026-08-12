@@ -169,3 +169,14 @@ cd assets
 mkdir images
 cd images
 touch background.jpg
+cd ebsite
+cd website
+cd ..
+cd ..
+cd ..
+pwd
+cd website
+cd ..
+cd website
+cd client/assets/images
+cd ../../..
