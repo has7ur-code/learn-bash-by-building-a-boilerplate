@@ -142,3 +142,5 @@ mv menlo.og menlo.otf
 ls --color=auto
 mkdir fonts
 ls --color=auto
+mv robotowoff fonts
+mv roboto.woff fonts
