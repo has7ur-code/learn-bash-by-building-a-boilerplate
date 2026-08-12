@@ -92,3 +92,4 @@ ls --color=auto
 touch index.js
 mkdir .gitingnore
 touch .gitignore
+ls --color=auto
