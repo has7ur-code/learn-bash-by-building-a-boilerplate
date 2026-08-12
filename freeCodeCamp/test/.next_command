@@ -145,3 +145,4 @@ ls --color=auto
 mv robotowoff fonts
 mv roboto.woff fonts
 find
+mv lato.ttf fonts
