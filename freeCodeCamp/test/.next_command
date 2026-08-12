@@ -187,3 +187,4 @@ mv header.png ..
 ls --color=auto
 find
 cd ..
+ls --color=auto
