@@ -157,3 +157,5 @@ mv styles.css client/src
 find
 find client
 find --help
+find -name index.tml
+find -name index.html
