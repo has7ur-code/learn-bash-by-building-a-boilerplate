@@ -215,3 +215,4 @@ cd ..
 mv footer.jpeg images
 mvmv images/footer.jpeg client/assets/images
 mv images/footer.jpeg client/assets/images
+find
