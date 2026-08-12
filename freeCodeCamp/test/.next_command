@@ -134,3 +134,8 @@ ls --color=auto
 mv roboto.font roboto.woff
 ls --color=auto
 mv lato.font lato.ttf
+mv menlo.font menlo.og
+mv menlo.font menlo.otf
+mv menlo.font menlo.otf
+ls --color=auto
+mv menlo.og menlo.otf
